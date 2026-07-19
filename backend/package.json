@@ -1,0 +1,15 @@
+{
+  "name": "velluma-studio-backend",
+  "version": "2.5.0",
+  "description": "Enterprise API & Cloud Sync Engine for Velluma Studio Digital Notebook",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
